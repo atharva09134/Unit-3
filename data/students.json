@@ -1,0 +1,87 @@
+{
+    "CS101": {
+        "roll_number": "CS101",
+        "name": "Asha Rao",
+        "department": "CSE",
+        "semester": 3,
+        "marks": {
+            "Mathematics": 92,
+            "Physics": 95,
+            "Programming": 90,
+            "English": 88,
+            "Data Structures": 94
+        },
+        "attendance": {
+            "attended": 92,
+            "held": 100
+        }
+    },
+    "CS102": {
+        "roll_number": "CS102",
+        "name": "Rahul Verma",
+        "department": "CSE",
+        "semester": 3,
+        "marks": {
+            "Mathematics": 58,
+            "Physics": 49,
+            "Programming": 66,
+            "English": 61,
+            "Data Structures": 55
+        },
+        "attendance": {
+            "attended": 70,
+            "held": 100
+        }
+    },
+    "EC201": {
+        "roll_number": "EC201",
+        "name": "Meera Iyer",
+        "department": "ECE",
+        "semester": 3,
+        "marks": {
+            "Mathematics": 81,
+            "Physics": 77,
+            "Programming": 85,
+            "English": 79,
+            "Data Structures": 83
+        },
+        "attendance": {
+            "attended": 88,
+            "held": 100
+        }
+    },
+    "ME301": {
+        "roll_number": "ME301",
+        "name": "Karan Singh",
+        "department": "MECH",
+        "semester": 3,
+        "marks": {
+            "Mathematics": 45,
+            "Physics": 38,
+            "Programming": 52,
+            "English": 60,
+            "Data Structures": 41
+        },
+        "attendance": {
+            "attended": 60,
+            "held": 100
+        }
+    },
+    "CE401": {
+        "roll_number": "CE401",
+        "name": "Priya Nair",
+        "department": "CIVIL",
+        "semester": 3,
+        "marks": {
+            "Mathematics": 73,
+            "Physics": 68,
+            "Programming": 71,
+            "English": 80,
+            "Data Structures": 75
+        },
+        "attendance": {
+            "attended": 82,
+            "held": 100
+        }
+    }
+}

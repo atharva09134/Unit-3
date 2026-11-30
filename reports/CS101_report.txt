@@ -1,0 +1,22 @@
+================================================
+              STUDENT REPORT CARD
+================================================
+Roll Number : CS101
+Name        : Asha Rao
+Department  : CSE    Semester: 3
+------------------------------------------------
+No.  Subject                Marks
+------------------------------------------------
+1    Mathematics               92
+2    Physics                   95
+3    Programming               90
+4    English                   88
+5    Data Structures           94
+------------------------------------------------
+Total       : 459 / 500
+Average     : 91.8
+Grade       : A+
+Best subject: Physics (95)   Weakest: English (88)
+------------------------------------------------
+Attendance  : 92/100 = 92.0% (Eligible)
+================================================

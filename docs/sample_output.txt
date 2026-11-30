@@ -1,0 +1,134 @@
+========================================================
+  STUDENT RECORD & ACADEMIC MANAGEMENT SYSTEM  (v3.0)
+  5 record(s) loaded from file
+========================================================
+
+============ MAIN MENU ============
+ 1. Add student
+ 2. Search student
+ 3. Update student
+ 4. Delete student
+ 5. Enter / update marks
+ 6. Record attendance
+ 7. Display all students
+ 8. Generate report card
+ 9. Class summary report
+ 0. Save and exit
+
+Enter choice: Roll     Name                Dept   Sem  Avg     Grade Att%
+--------------------------------------------------------------
+CE401    Priya Nair          CIVIL  3    73.4    B     82.0
+CS101    Asha Rao            CSE    3    91.8    A+    92.0
+CS102    Rahul Verma         CSE    3    57.8    D     70.0
+EC201    Meera Iyer          ECE    3    81.0    A     88.0
+ME301    Karan Singh         MECH   3    47.2    F     60.0
+
+============ MAIN MENU ============
+ 1. Add student
+ 2. Search student
+ 3. Update student
+ 4. Delete student
+ 5. Enter / update marks
+ 6. Record attendance
+ 7. Display all students
+ 8. Generate report card
+ 9. Class summary report
+ 0. Save and exit
+
+Enter choice: Roll number: ================================================
+              STUDENT REPORT CARD
+================================================
+Roll Number : CS101
+Name        : Asha Rao
+Department  : CSE    Semester: 3
+------------------------------------------------
+No.  Subject                Marks
+------------------------------------------------
+1    Mathematics               92
+2    Physics                   95
+3    Programming               90
+4    English                   88
+5    Data Structures           94
+------------------------------------------------
+Total       : 459 / 500
+Average     : 91.8
+Grade       : A+
+Best subject: Physics (95)   Weakest: English (88)
+------------------------------------------------
+Attendance  : 92/100 = 92.0% (Eligible)
+================================================
+Report card saved to /home/claude/student-record-academic-management-system/unit3_modular_files_exceptions/reports/CS101_report.txt
+
+============ MAIN MENU ============
+ 1. Add student
+ 2. Search student
+ 3. Update student
+ 4. Delete student
+ 5. Enter / update marks
+ 6. Record attendance
+ 7. Display all students
+ 8. Generate report card
+ 9. Class summary report
+ 0. Save and exit
+
+Enter choice: CLASS SUMMARY
+================================================
+Total students : 5
+Class average  : 70.24
+Highest        : Asha Rao (91.8)
+Lowest         : Karan Singh (47.2)
+
+Rank list
+------------------------------------------------
+ 1. Asha Rao               91.8   A+  CSE
+ 2. Meera Iyer             81.0   A   ECE
+ 3. Priya Nair             73.4   B   CIVIL
+ 4. Rahul Verma            57.8   D   CSE
+ 5. Karan Singh            47.2   F   MECH
+
+============ MAIN MENU ============
+ 1. Add student
+ 2. Search student
+ 3. Update student
+ 4. Delete student
+ 5. Enter / update marks
+ 6. Record attendance
+ 7. Display all students
+ 8. Generate report card
+ 9. Class summary report
+ 0. Save and exit
+
+Enter choice: Roll number:   1. Mathematics
+  2. Physics
+  3. Programming
+  4. English
+  5. Data Structures
+Subject number: [error] Invalid input: Subject number out of range.
+
+============ MAIN MENU ============
+ 1. Add student
+ 2. Search student
+ 3. Update student
+ 4. Delete student
+ 5. Enter / update marks
+ 6. Record attendance
+ 7. Display all students
+ 8. Generate report card
+ 9. Class summary report
+ 0. Save and exit
+
+Enter choice: Invalid choice. Please enter a number from the menu.
+
+============ MAIN MENU ============
+ 1. Add student
+ 2. Search student
+ 3. Update student
+ 4. Delete student
+ 5. Enter / update marks
+ 6. Record attendance
+ 7. Display all students
+ 8. Generate report card
+ 9. Class summary report
+ 0. Save and exit
+
+Enter choice: Data saved. Goodbye!
